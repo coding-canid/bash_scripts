@@ -1,7 +1,7 @@
 
 #!/usr/bin/env bash
 #
-# rename_spaces.sh - replace spaces in filenames with underscores
+# rename_spaces.sh - replace all spaces in filenames with underscores
 #
 # Usage:
 #   ./rename_spaces.sh [-n] [-r] [directory]
